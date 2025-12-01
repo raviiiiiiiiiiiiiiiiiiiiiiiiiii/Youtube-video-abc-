@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo One-Page Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #222;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(120deg, #6a11cb, #2575fc);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            max-width: 550px;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .hero a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            border-radius: 6px;
+            background: white;
+            color: #2575fc;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.2s ease;
+        }
+        .hero a:hover {
+            background: #e6e6e6;
+        }
+
+        /* Sections */
+        section {
+            padding: 70px 20px;
+            background: white;
+            margin: 20px auto;
+            max-width: 900px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2rem;
+            color: #333;
+        }
+
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .feature-box {
+            background: #f0f0ff;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .feature-box h3 {
+            margin-bottom: 10px;
+        }
+
+        /* Contact */
+        .contact-box {
+            text-align: center;
+        }
+        .contact-box a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 18px;
+            background: #2575fc;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>Build Websites in Minutes</h1>
+        <p>This is a demo one-page website generated automatically using ChatGPT — perfect for your tutorial.</p>
+        <a href="#features">Explore Features</a>
+    </div>
+
+    <!-- FEATURES -->
+    <section id="features">
+        <h2>Features of This Demo Website</h2>
+        <div class="features">
+            <div class="feature-box">
+                <h3>Fast Development</h3>
+                <p>Create full sites instantly just by describing what you want.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Clean Design</h3>
+                <p>Simple layout that works on all devices.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Fully Editable</h3>
+                <p>Customize every line of this code to fit your project.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section>
+        <h2>About This Demo</h2>
+        <p style="font-size: 1.1rem; line-height: 1.6;">
+            This page was generated automatically using a single prompt.  
+            It demonstrates how beginners can build landing pages, business sites, or portfolios without coding knowledge.
+            You can use this exact structure in your YouTube video to show people how powerful AI-generated web design is.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section>
+        <h2>Contact</h2>
+        <div class="contact-box">
+            <p>Want a site like this? Reach out anytime.</p>
+            <a href="https://wa.me/0000000000" target="_blank">Chat on WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 Demo Website · Built using ChatGPT for a YouTube Tutorial
+    </footer>
+
+</body>
+</html>
